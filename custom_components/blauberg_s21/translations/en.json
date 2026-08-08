@@ -28,6 +28,11 @@
                     }
                 }
             }
+        },
+        "number": {
+            "s21manualfanspeed": {
+                "name": "Manual fan speed"
+            }
         }
     }
 }
