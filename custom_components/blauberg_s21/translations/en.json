@@ -33,6 +33,25 @@
             "s21manualfanspeed": {
                 "name": "Manual fan speed"
             }
+        },
+        "sensor": {
+            "s21supplyfanspeed": {
+                "name": "Supply fan speed"
+            },
+            "s21extractfanspeed": {
+                "name": "Extract fan speed"
+            },
+            "s21intaketemperature": {
+                "name": "Intake air temperature"
+            },
+            "s21alarmstate": {
+                "name": "Alarm state",
+                "state": {
+                    "none": "None",
+                    "alarm": "Alarm",
+                    "warning": "Warning"
+                }
+            }
         }
     }
 }
